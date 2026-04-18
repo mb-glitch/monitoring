@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-monitoring-tool"    # Nazwa, której będziesz używać w pip
+version = "0.1.0"
+description = "Mój uniwersalny monitoring usług"
+readme = "README.md"
+authors = [{name = "Maciek Bilicki"}]
+dependencies = [
+    "python-dotenv",      # Jeśli logger sam ma ładować .env
+]
+
+[tool.setuptools]
+py-modules = ["monitoring"] # Wskazuje konkretny plik .py do instalacji
+
