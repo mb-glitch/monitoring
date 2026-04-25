@@ -9,9 +9,10 @@ description = "Mój uniwersalny monitoring usług"
 readme = "README.md"
 authors = [{name = "Maciek Bilicki"}]
 dependencies = [
-    "python-dotenv",      # Jeśli logger sam ma ładować .env
+    "python-dotenv",
+    "requests",
 ]
 
 [tool.setuptools]
-py-modules = ["monitoring"] # Wskazuje konkretny plik .py do instalacji
+py-modules = ["mymonitoring"] # Wskazuje konkretny plik .py do instalacji
 

@@ -1,0 +1,7 @@
+mymonitoring.py
+pyproject.toml
+my_monitoring_tool.egg-info/PKG-INFO
+my_monitoring_tool.egg-info/SOURCES.txt
+my_monitoring_tool.egg-info/dependency_links.txt
+my_monitoring_tool.egg-info/requires.txt
+my_monitoring_tool.egg-info/top_level.txt
