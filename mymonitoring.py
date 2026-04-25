@@ -4,7 +4,7 @@ import requests
 import logging
 from dotenv import load_dotenv
 #pakiety z katalogu
-from logger_setup import setup_logging
+#from logger_setup import setup_logging
 
 load_dotenv(".env")
 # ========================
@@ -12,7 +12,7 @@ load_dotenv(".env")
 # ========================
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 log_path = os.path.join(BASE_DIR, "logs", "monitoring.log")
-setup_logging(log_file_path=log_path, log_level=logging.DEBUG)  # INFO
+#setup_logging(log_file_path=log_path, log_level=logging.DEBUG)  # INFO
 logger = logging.getLogger(__name__)
 
 class Monitoring:
